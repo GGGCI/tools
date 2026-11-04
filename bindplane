@@ -1,0 +1,1 @@
+sudo sh -c "$(curl -fsSlL 'https://bdot.bindplane.com/v1.111.0/install_unix.sh')" install_unix.sh -e 'wss://app.bindplane.com/v1/opamp' -s '01M6JNF6PA9T624GTF9B2TQB1M' -v '1.111.0'
